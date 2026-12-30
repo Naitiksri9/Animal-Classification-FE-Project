@@ -82,15 +82,6 @@ animal-classification-fe-project/
 
 ---
 
-## ☁️ Deploy on Streamlit Community Cloud (Free)
-
-1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-2. Click **Create app** and select `Naitiksri9/Animal-Classification-FE-Project` (`main` branch).
-3. Set **Main file path** to `animal_dataset/web_app/app.py`.
-4. Click **Deploy**. Both **Upload Image** and **Use Webcam** (via browser camera permission) work on the live link.
-
----
-
 ## 🐶🐱 Supported Breeds (37)
 
 **Cats (12):**
