@@ -1,0 +1,17 @@
+# Private interview/study notes (never commit to Git)
+private_notes/
+
+# Raw dataset (too large for GitHub)
+animal_dataset/animal_dataset_raw/
+animal_dataset/oxford-iiit-pet/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
