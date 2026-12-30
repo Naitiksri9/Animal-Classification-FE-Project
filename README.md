@@ -1,9 +1,12 @@
 # 🐾 Cat & Dog Breed Classifier
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-2ea44f?logo=streamlit&logoColor=white)](https://animal-classification-fe-project-gqxcchnkerh4njkptlagrk.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ResNet18-EE4C2C?logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Decoding-5C3EE8?logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
+
+> **🚀 Try it live:** [animal-classification-fe-project-gqxcchnkerh4njkptlagrk.streamlit.app](https://animal-classification-fe-project-gqxcchnkerh4njkptlagrk.streamlit.app/)
 
 A web application that identifies **37 cat and dog breeds** (12 cat breeds and 25 dog breeds) from an uploaded photo or a live webcam snapshot. Built with **PyTorch (ResNet18)**, **OpenCV**, and **Streamlit** using the [Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/) (**7,390 images**).
 
